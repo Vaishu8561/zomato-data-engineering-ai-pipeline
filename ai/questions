@@ -1,0 +1,30 @@
+1. Delivery-related questions
+1. What are the most common complaints in delivery?
+2. What delivery issues do customers face most frequently?
+3. Why are customers unhappy with delivery services?
+4. What is the most common delivery problem?
+5. Are customers complaining about late deliveries?
+2. Food quality
+6. What are the most common food quality complaints?
+7. What do customers dislike about food quality?
+8. Are customers complaining about cold food?
+
+3. Pricing
+9. What are the most common pricing complaints?
+10. Are customers unhappy with high food prices?
+
+4. Customer sentiment
+11. What percentage of reviews are positive, negative, and neutral?
+12. What are the major reasons behind negative reviews?
+13. Which topic has the most negative customer feedback?
+
+5. Restaurant service
+14. What are the common complaints about restaurant service?
+15. What problems do customers face with packaging?
+
+Text-to-SQL testing ke liye best 5 questions
+1. Show total sales by month.
+2. Find the top 10 restaurants by number of orders.
+3. Find the top 10 most ordered food items.
+4. Count orders by order status.
+5. Find the average rating of restaurants in each city.
